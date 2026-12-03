@@ -1,0 +1,62 @@
+\documentclass[a4paper,12pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[dutch]{babel}
+\usepackage[dutch]{cleveref}
+\usepackage{csquotes}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{booktabs}
+
+\usepackage[
+    style=apa,
+    backend=biber
+]{biblatex}
+
+%\newcolumntype{g}{>{\columncolor{gray!12}}c}
+
+\DefineBibliographyStrings{dutch}{
+  references = {Literatuurlijst},
+}
+
+\DeclareLanguageMapping{dutch}{dutch-apa}
+
+\addbibresource{references.bib}
+
+\renewcommand{\arraystretch}{1.5} 
+
+\newcommand{\parcite}[2]{\parencite[§~#1]{#2}}
+\newcommand{\Bim}{Business informatiemanagement}
+\newcommand{\bim}{business informatiemanagement}
+\newcommand{\Fb}{Functioneel beheer}
+\newcommand{\fb}{functioneel beheer}
+\newcommand{\Fber}{Functioneel beheerder}
+\newcommand{\fber}{functioneel beheerder}
+\newcommand{\Go}{Gebruikersorganisatie}
+\newcommand{\go}{gebruikersorganisatie}
+\newcommand{\Gr}{Gebruikersrequirements}
+\newcommand{\gr}{gebruikersrequirements}
+\newcommand{\Iv}{Informatievoorziening}
+\newcommand{\iv}{informatievoorziening}
+\newcommand{\org}{Overheidsorganisatie X}
+\newcommand{\href}[1]{hoofdstuk~\labelcref{#1}}
+\newcommand{\Href}[1]{Hoofdstuk~\labelcref{#1}}
+
+\crefname{figure}{figuur}{figuren}
+
+\begin{document}
+
+\input{chapters/0_preliminaria/_index.tex}
+
+\tableofcontents
+
+\newpage
+
+\input{chapters/1_corpus/_index.tex}
+
+\newpage
+
+\input{chapters/2_postliminaria/_index.tex}
+
+\end{document}
